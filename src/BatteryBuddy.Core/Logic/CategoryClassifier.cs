@@ -63,10 +63,34 @@ namespace BatteryBuddy.Core.Logic
                 return DeviceCategory.Mouse;
             if (Has(name, "keyboard", "tastatur", "keys", "mx keys", "k380", "k850"))
                 return DeviceCategory.Keyboard;
-            // AirPods Max are over-ear; generic "pods"/"earphones" are too ambiguous to infer in-ear construction.
-            if (Has(name, "airpods max"))
+            // Open-ear products and over-ear models are not Earbuds, even if manufacturers call them earbuds.
+            if (Has(name,
+                "airpods max",
+                "ugreen fitbuds", "aerofit", "aeroclip", "opendots", "open dots",
+                "open-ear", "open ear", "linkbuds"))
                 return DeviceCategory.Headset;
-            if (Has(name, "earbud", "ear bud", "in-ear", "in ear", "airpods", "galaxy buds", "pixel buds", "wf-1000"))
+            if (Has(name,
+                "earbud", "ear bud", "in-ear", "in ear",
+                "airpods", "galaxy buds", "pixel buds", "wf-", "inzone buds",
+                "quietcomfort earbuds", "elite 85t", "elite 2", "elite 3", "elite 4 active",
+                "elite 5", "elite 7", "elite 8", "elite 10", "momentum true wireless",
+                "cx true wireless", "sport true wireless", "true wireless",
+                "tune buds", "tune beam", "tune flex", "wave buds", "live buds",
+                "live flex", "tour pro", "endurance peak", "endurance race", "reflect aero",
+                "quantum tws", "zen air",
+                "beats fit pro", "beats studio buds", "beats solo buds", "powerbeats",
+                "redmi buds", "xiaomi buds", "mi true wireless", "freebuds", "enco ",
+                "oneplus nord buds", "oneplus buds", "nothing ear", "nothing buds",
+                "realme buds", "moto buds", "motorola buds",
+                "skullcandy dime", "skullcandy sesh", "skullcandy indy",
+                "smokin' buds", "smokin buds", "ecobuds",
+                "jbuds", "earfun air", "earfun free",
+                "tozo ", "qcy ", "soundpeats", "haylou", "tribit",
+                "baseus bowie", "baseus wm", "melobuds",
+                "beoplay ex", "beoplay eleven", "bowers & wilkins pi",
+                "technics az-", "technics eah-az", "denon perl",
+                "cambridge melomania", "marshall motif", "marshall minor",
+                "audio-technica ath-twx", "audio technica ath-twx"))
                 return DeviceCategory.Earbuds;
             if (Has(name, "headset", "headphone", "buds", "earphone", "pods", "ath-", "wh-1000"))
                 return DeviceCategory.Headset;

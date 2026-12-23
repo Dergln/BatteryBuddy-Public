@@ -1,5 +1,11 @@
 # BatteryBuddy 1.0.18
 
+## Earbuds recognition and tray artwork
+
+- In-ear devices with clear vendor and model families are recognized as Earbuds.
+- Open-ear, open-ring, hook-style and over-ear products remain Headsets.
+- Earbuds artwork is larger in stacked tray icons without overlapping the percentage.
+
 ## High-DPI settings window
 
 - Settings now fit the available monitor work area when opened and after DPI

@@ -90,11 +90,25 @@ namespace BatteryBuddy.App.Services
                     g.Clear(Color.Transparent);
                     g.InterpolationMode = InterpolationMode.HighQualityBicubic;
                     g.PixelOffsetMode = PixelOffsetMode.HighQuality;
-                    CategoryImages.Draw(g, image, new RectangleF(0, 0, size, size * 0.46f));
-                    CategoryImages.Draw(g, text, new RectangleF(0, size * 0.5f, size, size * 0.5f));
+                    var artworkBounds = CategoryImageBounds(entry.Category, size);
+                    var numberBounds = NumberBounds(entry.Category, size);
+                    CategoryImages.Draw(g, image, artworkBounds);
+                    CategoryImages.Draw(g, text, numberBounds);
                 }
                 return CreateIcon(bmp);
             }
+        }
+
+        internal static RectangleF CategoryImageBounds(DeviceCategory category, float size)
+        {
+            var height = category == DeviceCategory.Earbuds ? size * 0.52f : size * 0.46f;
+            return new RectangleF(0, 0, size, height);
+        }
+
+        internal static RectangleF NumberBounds(DeviceCategory category, float size)
+        {
+            var top = category == DeviceCategory.Earbuds ? size * 0.52f : size * 0.5f;
+            return new RectangleF(0, top, size, size - top);
         }
 
         private static Bitmap GlyphBitmap(DeviceCategory category, int size, bool light)
