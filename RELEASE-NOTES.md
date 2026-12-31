@@ -1,3 +1,16 @@
+# BatteryBuddy 1.0.19
+
+## TECKNET E801 compatibility status
+
+- DeviceList includes TECKNET E801 / MG2606, 2.4 GHz receiver `248A:4073`,
+  clearly marked **Tested: no battery data**.
+- Windows and passive HID observations expose no supported 2.4 GHz battery
+  query; no proprietary commands or guessed percentages are added.
+- Bluetooth battery support remains unchanged and is independent of the
+  2.4 GHz receiver entry.
+- This records the incompatible 2.4 GHz result, not unsuccessful hardware
+  or a claim that the manufacturer can never add support.
+
 # BatteryBuddy 1.0.18
 
 ## Earbuds recognition and tray artwork

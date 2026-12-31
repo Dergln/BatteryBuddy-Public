@@ -183,6 +183,7 @@ namespace BatteryBuddy.Core.Providers
         public const string Vader5Pro = "flydigi-vader-5-pro";
         public const string Eweadn = "eweadn-wireless-mice";
         public const string CherryStreamDesktop = "cherry-stream-desktop";
+        public const string TecknetE801 = "tecknet-e801";
 
         private static readonly DeviceCatalogSource BatteryBuddySource =
             new DeviceCatalogSource("BatteryBuddy", "https://github.com/Dergln/BatteryBuddy-Public", null);
@@ -198,6 +199,8 @@ namespace BatteryBuddy.Core.Providers
                     null, BatteryBuddySource),
                 new DeviceCatalogEntry(CherryStreamDesktop, "CHERRY STREAM DESKTOP (JD-85K / JD-85M)",
                     "2.4 GHz / JD-85R (046A:0115)", "devicelist.comment.cherryStream", true, BatteryBuddySource),
+                new DeviceCatalogEntry(TecknetE801, "TECKNET E801 (MG2606)",
+                    "2.4 GHz / 248A:4073", "devicelist.comment.cherryStream", true, BatteryBuddySource),
                 new DeviceCatalogEntry(LogitechHidpp, "Logitech HID++ 2.0", "USB / Bluetooth",
                     "devicelist.comment.logitech", BatteryBuddySource),
                 new DeviceCatalogEntry(SteelSeriesNova7, "SteelSeries Arctis Nova 7 (1038:22A1)", "2.4 GHz receiver",
